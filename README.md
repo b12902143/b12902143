@@ -1,5 +1,10 @@
 ## Hi there 👋
+# Jieyuan Cheng
 
+Undergraduate student at National Taiwan University.  
+Exchange student at University of California, Los Angeles.
+
+Email: b12902143@ntu.edu.tw
 <!--
 **b12902143/b12902143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
